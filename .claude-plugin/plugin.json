@@ -1,0 +1,9 @@
+{
+  "name": "retently",
+  "version": "0.1.0",
+  "description": "Interact with your Retently customer feedback data — pull survey responses, identify themes, and access NPS, CSAT, and trends reports.",
+  "author": {
+    "name": "Retently"
+  },
+  "keywords": ["retently", "nps", "csat", "feedback", "customer-experience", "surveys"]
+}
